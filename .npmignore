@@ -1,0 +1,52 @@
+# 源代码文件（只发布构建后的文件）
+src/
+gulp_tasks/
+gulpfile.js
+
+# 开发依赖和配置
+node_modules/
+.sass-cache/
+*.log
+.DS_Store
+package-lock.json
+pnpm-lock.yaml
+
+# 开发工具配置
+.vscode/
+.idea/
+.eslintcache
+config.cfg
+filemgr-mac
+qrsctl
+casper.xml
+
+# 编辑器配置（保留 .editorconfig）
+.jshintrc
+
+# 文档和示例（可选择性包含）
+# README.md
+# CHANGELOG.md
+# CONTRIBUTING.md
+# LICENSE
+
+# 测试文件
+test/
+*.test.js
+*.spec.js
+
+# 临时文件
+*.tmp
+*.swp
+*.swo
+*~
+
+# 构建缓存
+.cache/
+.parcel-cache/
+
+# 环境文件
+.env
+.env.local
+.env.development
+.env.test
+.env.production

@@ -1,0 +1,68 @@
+{
+  "name": "growingio-sdk-web-saas",
+  "version": "0.0.2",
+  "description": "[已弃用] 老 SaaS 平台的 Web 端用户行为数据采集 SDK。请使用 4.0 版本：https://github.com/growingio/growingio-sdk-webjs-autotracker",
+  "deprecated": "此包已弃用，不再维护。请使用最新的 4.0 版本 SDK：https://github.com/growingio/growingio-sdk-webjs-autotracker",
+  "main": "dist/scripts/gio.js",
+  "keywords": [
+    "analytics",
+    "tracking",
+    "web-analytics",
+    "user-behavior",
+    "autotrack",
+    "埋点",
+    "数据采集",
+    "用户行为分析"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "GPL-3.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/growingio-sdk-web-saas.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/growingio-sdk-web-saas/issues"
+  },
+  "homepage": "https://github.com/your-username/growingio-sdk-web-saas#readme",
+  "engines": {
+    "node": "10.x",
+    "npm": ">=6.0.0"
+  },
+  "browser": {
+    "tree-mirror": "./src/scripts/core/vendor/tree-mirror.js",
+    "cookie": "./src/scripts/core/vendor/cookie.js",
+    "lzstring": "./src/scripts/core/vendor/lz-string.js",
+    "json2": "./src/scripts/core/vendor/json2.js"
+  },
+  "dependencies": {
+    "browser-sync": "^1.8.1",
+    "browserify": "^14.0.0",
+    "browserify-shim": "~3.8.6",
+    "coffeeify": "^1.1.0",
+    "gulp": "3.8.11",
+    "gulp-browserify": "^0.5.1",
+    "gulp-concat": "~2.5.2",
+    "gulp-jade": "~0.3.0",
+    "gulp-load-plugins": "^0.10.0",
+    "gulp-plumber": "^1.0.1",
+    "gulp-rename": "^1.2.2",
+    "gulp-uglify": "~1.2.0",
+    "gulp-util": "3.0.4",
+    "marked": "^0.3.6",
+    "mutation-observer": "1.0.3",
+    "require-dir": "^0.3.2"
+  },
+  "scripts": {
+    "start": "gulp web",
+    "build": "gulp web_build",
+    "publish": "gulp web_build"
+  },
+  "devDependencies": {
+    "finalhandler": "^0.5.1",
+    "jquery": "^3.1.1",
+    "markdown": "^0.5.0",
+    "natives": "^1.1.6",
+    "serve-static": "^1.11.1",
+    "watchify": "^3.9.0"
+  }
+}
